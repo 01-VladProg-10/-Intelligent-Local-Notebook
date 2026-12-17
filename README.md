@@ -32,4 +32,4 @@ Gdy `config.json` nie istnieje, uzywane sa wartosci domyslne.
 
 ## Autorzy
 
-_Do uzupelnienia._
+Vladyslav Polishchuk
