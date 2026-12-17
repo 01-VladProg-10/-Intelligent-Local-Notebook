@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Lokalne dane i konfiguracja uzytkownika
+config.json
+*.db
+
+# IDE
+.idea/
+.vscode/
