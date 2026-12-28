@@ -6,6 +6,7 @@ from tkinter import messagebox
 
 from notebook.config import load_config
 from notebook.gui import NotebookApp
+from notebook.llm_service import LocalNoteAssistant
 from notebook.repository import NoteRepository
 
 
@@ -21,7 +22,12 @@ def main() -> None:
         root.destroy()
         return
 
-    NotebookApp(root, repo)
+    assistant = LocalNoteAssistant(
+        model=config.model,
+        host=config.ollama_host,
+        timeout_seconds=config.timeout_seconds,
+    )
+    NotebookApp(root, repo, assistant)
     root.mainloop()
 
 
